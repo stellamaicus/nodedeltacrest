@@ -47,11 +47,24 @@ void parity_count() {
     (void)odds;
 }
 
+void char_frequency() {
+    std::string text = "banana";
+    int count = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == 'a') count += 1;
+    }
+    (void)count;
+}
+
+void product_range() {
+    int acc = 1;
+    for (int i = 1; i <= 5; ++i) acc *= i;
+    (void)acc;
+}
+
 extern "C" int cedar_orbit();
-extern "C" void bright_boulder();
-extern "C" void silver_prism();
-extern "C" void subtle_haven();
-extern "C" void amber_lantern();
+extern "C" void frost_crescent();
+extern "C" void ivory_canyon();
 
 int main() {
     leading_zeros();
@@ -60,9 +73,9 @@ int main() {
     shift_right();
     midpoint_value();
     parity_count();
-    bright_boulder();
-    silver_prism();
-    subtle_haven();
-    amber_lantern();
+    char_frequency();
+    product_range();
+    frost_crescent();
+    ivory_canyon();
     return cedar_orbit();
 }
